@@ -13,3 +13,6 @@ Welcome to the udemy-spark-streaming wiki!
 
 ![image](https://user-images.githubusercontent.com/65204048/103450745-886a8680-4ce0-11eb-9eb7-fcf7a2167f4f.png)
 
+# Streaming Aggregations
+
+![image](https://user-images.githubusercontent.com/65204048/103611659-be11a880-4f48-11eb-9a74-39f05dd64ee9.png)
