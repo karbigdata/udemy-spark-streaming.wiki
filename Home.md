@@ -19,3 +19,6 @@ Welcome to the udemy-spark-streaming wiki!
 
 # Streaming joins
 ![image](https://user-images.githubusercontent.com/65204048/103614080-d2a46f80-4f4d-11eb-8d97-4dd934dfecb9.png)
+
+# Streaming DataSets
+![image](https://user-images.githubusercontent.com/65204048/103617674-ae985c80-4f54-11eb-971d-4bab37db12e5.png)
