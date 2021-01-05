@@ -16,3 +16,6 @@ Welcome to the udemy-spark-streaming wiki!
 # Streaming Aggregations
 
 ![image](https://user-images.githubusercontent.com/65204048/103611659-be11a880-4f48-11eb-9a74-39f05dd64ee9.png)
+
+# Streaming joins
+![image](https://user-images.githubusercontent.com/65204048/103614080-d2a46f80-4f4d-11eb-8d97-4dd934dfecb9.png)
