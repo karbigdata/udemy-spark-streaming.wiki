@@ -22,3 +22,6 @@ Welcome to the udemy-spark-streaming wiki!
 
 # Streaming DataSets
 ![image](https://user-images.githubusercontent.com/65204048/103617674-ae985c80-4f54-11eb-971d-4bab37db12e5.png)
+
+pros of DataSet is type safe and cons are map funcs wich are lambdas are not optmized by spark as spark does for DataFrames
+
