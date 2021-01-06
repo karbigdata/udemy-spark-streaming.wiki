@@ -4,3 +4,5 @@
 
 reading data  as streams from jdbc is not supported 
 
+# Cassandra
+![image](https://user-images.githubusercontent.com/65204048/103733974-f086d880-5010-11eb-9a65-031e6b84c922.png)
